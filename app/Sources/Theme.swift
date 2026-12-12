@@ -34,7 +34,7 @@ enum Lamp: Int, CaseIterable, Hashable {
         case .waiting: return Color(hex: 0xFBBF24)
         case .nobody: return Color(hex: 0xFF5A5F)
         case .paused: return Color(hex: 0x7DD3FC)
-        case .system: return Color(hex: 0x6B7280)
+        case .system: return Color(hex: 0x2E9E58)
         }
     }
 

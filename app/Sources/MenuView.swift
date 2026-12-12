@@ -2,7 +2,7 @@ import Sparkle
 import SwiftUI
 
 /// The menu-bar window: a faceplate with the LED meter, three gauges and a lamp per thing running.
-/// Colour is state: green in use, amber waiting, red nobody, ice blue paused, grey you and macOS.
+/// Colour is state: green in use, amber waiting, red nobody, ice blue paused, deep green you and macOS.
 struct MenuView: View {
     let updater: SPUUpdater
     @EnvironmentObject var store: Store

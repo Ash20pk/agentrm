@@ -33,7 +33,7 @@ struct Reading {
 extension Store {
     func lamp(for r: Resource) -> Lamp {
         if r.paused_at != nil { return .paused }
-        // Docker's VM and Xcode's helpers belong to no one by design: grey, not "nobody".
+        // Docker's VM and Xcode's helpers belong to no one by design: the system colour, not "nobody".
         if r.pinned == true || r.selfRestarting { return .system }
         if let lid = r.lease_id {
             return status?.leases?[lid]?.verified == false ? .waiting : .inUse

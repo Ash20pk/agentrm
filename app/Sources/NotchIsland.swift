@@ -757,7 +757,7 @@ struct NotchMeter: View {
 
     private func color(_ s: Segment) -> Color {
         switch s {
-        case .lit(let l): return l == .system ? Color(hex: 0x6B7280) : l.color
+        case .lit(let l): return l.color
         case .kept: return Color(white: 0.33)
         case .off: return Color(white: 0.17)
         }
