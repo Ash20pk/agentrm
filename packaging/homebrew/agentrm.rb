@@ -1,6 +1,6 @@
 cask "agentrm" do
-  version "0.3.0"
-  sha256 "870fec6ba98d3387b4c6524c49dbd501db7b1019aac619b2311a741b9758f841"
+  version "0.3.1"
+  sha256 "ad6e164d875b7184b39880f7175eea410195a3ec8b82fc48a2f9e5724a0c986c"
 
   url "https://github.com/Ash20pk/agentrm/releases/download/v#{version}/AgentRM-#{version}.dmg"
   name "AgentRM"
